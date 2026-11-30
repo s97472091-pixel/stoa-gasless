@@ -1,0 +1,38 @@
+{
+  "note": "Excerpt of the JSON body the Stoa service returned for the paid call. The full body also carries the market block from CoinMarketCap (total market cap, dominance, fear and greed). Numbers are copied verbatim from the response.",
+  "paidCall": {
+    "tx": "0x2ccb3106471e89bfc0d5968ad440af9fc6bfbdc3d5062fb7c45de86f2047da6d",
+    "block": 126639216,
+    "httpStatus": 200,
+    "attempt": 1,
+    "service": "ed1bd215 (Stoa trade brief, example)",
+    "price": "0.01 USDG",
+    "sentBy": "0x73748F1861c634B1F9e047Dc738e250cc68C535e (relayer, paid the gas)",
+    "authorizedBy": "0x9Fb8B475e83f779920A40d6D8D4CC29c8510725C (payer, signed only)"
+  },
+  "token": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+  "safety": {
+    "chain": "robinhood",
+    "symbol": "USDG",
+    "verdict": "ok",
+    "test": {
+      "buyOk": true,
+      "sellOk": true,
+      "buyTaxPct": 0,
+      "sellTaxPct": 0,
+      "roundTripPct": -0.05,
+      "why": null
+    },
+    "checkedAt": 1796054179
+  },
+  "market": {
+    "usdgUsd": 0.999959,
+    "token": {
+      "listedOnCmc": true,
+      "priceUsd": 0.999988,
+      "marketCapUsd": 648115730,
+      "liquidityUsd": 53676733,
+      "cmcRiskLabel": "safe"
+    }
+  }
+}
